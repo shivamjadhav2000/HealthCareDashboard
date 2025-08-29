@@ -1,46 +1,57 @@
-# Getting Started with Create React App
+# Shivam Jadhav - Software Engineer
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Contact:**
+- Email: jadhavshivam0228@gmail.com
+- Phone: (940) 843-9864
+- Location: Denton, Texas
+- LinkedIn: [linkedin.com/in/shivamjadhav](https://linkedin.com/in/shivamjadhav/)
 
-## Available Scripts
+**About the Developer:**
+Shivam Jadhav is a Software Engineer with 5+ years of experience in full-stack development, cloud-native applications, and distributed systems. He has expertise in building scalable systems, APIs, microservices, AI/ML integrations, and IoT platforms. Shivam has successfully delivered projects that improved operational efficiency, reduced costs, and increased system uptime.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+#  Coalition Technologies Patient Data API for FED Skills Test
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+A web application for managing patient diagnostics and monitoring vital signs, including interactive charts and diagnostic lists.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Features
 
-### `npm test`
+- Interactive line charts for patient diagnosis history
+- Detailed patient vital statistics display
+- Scrollable diagnostic list
+- Responsive and user-friendly UI
+- Real-time data selection and visualization
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Technologies Used
 
-### `npm run build`
+- **Frontend:** React, TypeScript, Tailwind CSS
+- **Charts:** Chart.js, react-chartjs-2
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Setup Instructions
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm start
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Developer Notes
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- The top chart area automatically adjusts based on available space.
+- The diagnostic list has scrollable overflow for large datasets.
+- Data for charts and tables is dynamically populated from backend APIs.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## Contact
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+For any inquiries or contributions, reach out to Shivam Jadhav via email or LinkedIn.
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+*Developed with ❤️ by Shivam Jadhav*
 
-To learn React, check out the [React documentation](https://reactjs.org/).
