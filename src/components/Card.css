@@ -1,0 +1,28 @@
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* only hide x-overflow */
+}
+
+/* Card variant that should stretch full height of parent */
+.card.full {
+  height: 100%;    /* fill parent */
+  min-height: 0;   /* critical for flex scroll areas */
+}
+
+/* Card body with scroll when needed */
+.card-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 1rem;
+
+  scrollbar-width: thin;
+  scrollbar-color: #aaa transparent;
+}
+.card-body::-webkit-scrollbar { width: 6px; }
+.card-body::-webkit-scrollbar-track { background: transparent; }
+.card-body::-webkit-scrollbar-thumb { background: #aaa; border-radius: 3px; }
