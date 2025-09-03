@@ -11,7 +11,7 @@ Shivam Jadhav is a Software Engineer with 5+ years of experience in full-stack d
 
 ---
 
-#  Coalition Technologies Patient Data API for FED Skills Test
+#  Health Care Dashboard
 ![Dashboard](image.png)
 A web application for managing patient diagnostics and monitoring vital signs, including interactive charts and diagnostic lists.
 
